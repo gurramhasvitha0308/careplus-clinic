@@ -1,0 +1,1240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarePlus Clinic | Modern Professional Healthcare & Booking Portal</title>
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="Access quality healthcare simplified at CarePlus Clinic. Book appointments online, check real-time doctor availability, explore health checkup packages, and manage your medical reports in our secure portal.">
+    <meta name="keywords" content="healthcare, clinic, book doctor appointment online, medicine pharmacy delivery, medical reports portal, health checkup package">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Sticky Navigation Header -->
+    <header class="glass-panel">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#home" class="logo" onclick="navigateToSection('home')">
+                    <i data-lucide="heart-pulse"></i>
+                    <span>CarePlus</span>Clinic
+                </a>
+                
+                <div class="nav-links" id="navLinks">
+                    <a href="#home" class="active" onclick="navigateToSection('home')">Home</a>
+                    <a href="#services" onclick="navigateToSection('services')">Services</a>
+                    <a href="#doctors" onclick="navigateToSection('doctors')">Doctors</a>
+                    <a href="#pharmacy" onclick="navigateToSection('pharmacy')">Pharmacy</a>
+                    <a href="#packages" onclick="navigateToSection('packages')">Packages</a>
+                    <a href="#portal" onclick="navigateToSection('portal')">Patient Portal</a>
+                    <a href="#admin" onclick="navigateToSection('admin')">Admin Panel</a>
+                </div>
+
+                <div class="nav-actions">
+                    <!-- Theme Toggle -->
+                    <button class="theme-toggle" id="themeToggleBtn" aria-label="Toggle light/dark theme">
+                        <i data-lucide="moon" class="moon-icon"></i>
+                        <i data-lucide="sun" class="sun-icon"></i>
+                    </button>
+
+                    <!-- Quick Appointment Button -->
+                    <button class="btn btn-primary" onclick="openBookingModal()">
+                        <i data-lucide="calendar"></i>
+                        <span>Book Appt</span>
+                    </button>
+
+                    <!-- Mobile Hamburger -->
+                    <button class="hamburger" id="hamburgerMenu" aria-label="Open mobile menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        
+        <!-- ================= HOME / HERO SECTION ================= -->
+        <section id="home" class="hero-section">
+            <div class="hero-bg-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+            </div>
+            <div class="container">
+                <div class="hero-grid">
+                    
+                    <div class="hero-content">
+                        <div class="hero-tag">
+                            <i data-lucide="shield-check"></i>
+                            <span>Trusted Healthcare Partner</span>
+                        </div>
+                        <h1>Quality Healthcare, <br><span>Simplified</span></h1>
+                        <p>Book appointments, consult experienced doctors, explore wellness packages, and access medical pharmacy inquiries with ease. We stand by your family's health needs 24/7.</p>
+                        <div class="hero-ctas">
+                            <button class="btn btn-primary" onclick="openBookingModal()">
+                                <i data-lucide="calendar-check"></i>
+                                Book Appointment
+                            </button>
+                            <button class="btn btn-outline" onclick="navigateToSection('services')">
+                                View Services
+                            </button>
+                            <button class="btn btn-outline" onclick="navigateToSection('contact')">
+                                Contact Clinic
+                            </button>
+                        </div>
+                        <div class="hero-stats">
+                            <div class="stat-item">
+                                <h3 id="statPatients">25K+</h3>
+                                <p>Patients Served</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3 id="statExperience">15+</h3>
+                                <p>Years Experience</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3 id="statDoctors">45+</h3>
+                                <p>Doctors Available</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hero-visual">
+                        <div class="hero-main-card glass-panel">
+                            <div class="pulse-ring"></div>
+                            <div class="medical-graphic-container">
+                                <div class="card-illustrations">
+                                    <i data-lucide="heart-handshake" class="main-icon"></i>
+                                    <h3>CarePlus Clinic</h3>
+                                    <p style="color: var(--text-muted); font-size: 0.85rem; margin-top: 0.5rem; text-align: center;">Your digital gateway to health assistance. Use the panel above to navigate services, products, and admin settings.</p>
+                                </div>
+                            </div>
+
+                            <!-- Floating Widgets -->
+                            <div class="floating-widget fw-1 glass-panel">
+                                <div class="fw-icon teal">
+                                    <i data-lucide="check-circle-2"></i>
+                                </div>
+                                <div class="fw-info">
+                                    <span>Live Availability</span>
+                                    <strong>9 Doctors Duty</strong>
+                                </div>
+                            </div>
+
+                            <div class="floating-widget fw-2 glass-panel">
+                                <div class="fw-icon blue">
+                                    <i data-lucide="truck"></i>
+                                </div>
+                                <div class="fw-info">
+                                    <span>Meds Delivery</span>
+                                    <strong>Home Delivery</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- EMERGENCY BANNER -->
+        <section class="emergency-banner">
+            <div class="container">
+                <div class="emergency-flex">
+                    <div class="emergency-info">
+                        <div class="icon-box">
+                            <i data-lucide="ambulance"></i>
+                        </div>
+                        <div class="emergency-text">
+                            <h3>Need Urgent Assistance / Emergency?</h3>
+                            <p>Immediate ambulance dispatch, trauma support, and active emergency care line available 24/7.</p>
+                        </div>
+                    </div>
+                    <div class="emergency-actions">
+                        <a href="tel:+18005550199" class="btn btn-emergency">
+                            <i data-lucide="phone-call"></i>
+                            Call Emergency Team
+                        </a>
+                        <div class="emergency-phone">
+                            <span>1-800-555-0199</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= SERVICES SECTION ================= -->
+        <section id="services" class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Our Medical Services</h2>
+                    <p>We provide comprehensive medical assistance with specialized departments equipped with state-of-the-art diagnostic tools.</p>
+                </div>
+                <div class="services-grid" id="servicesGrid">
+                    <!-- Dynamic Services populated by app.js -->
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= DOCTORS DASHBOARD ================= -->
+        <section id="doctors" class="section-padding" style="background-color: var(--bg-tertiary);">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Meet Our Specialists</h2>
+                    <p>Consult with highly qualified and experienced medical professionals across various clinical disciplines.</p>
+                </div>
+
+                <div class="doctors-filter-row">
+                    <div class="dept-pills" id="deptFilterPills">
+                        <button class="dept-pill active" onclick="filterDoctors('all')">All Specialities</button>
+                        <!-- Dynamic department filters by app.js -->
+                    </div>
+                </div>
+
+                <div class="doctors-grid" id="doctorsGrid">
+                    <!-- Dynamic Doctor cards populated by app.js -->
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= PHARMACY & MEDICINES ================= -->
+        <section id="pharmacy" class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Pharmacy & Medicines</h2>
+                    <p>Check medicine availability, submit prescription inquiries, or request home delivery refills online.</p>
+                </div>
+
+                <div class="pharmacy-layout">
+                    
+                    <!-- Sidebar Controls & Rx Upload -->
+                    <div class="pharmacy-sidebar">
+                        <div class="pharmacy-search-box">
+                            <i data-lucide="search"></i>
+                            <input type="text" id="medicineSearchInput" placeholder="Search medicines by name or category..." onkeyup="filterPharmacy()">
+                        </div>
+
+                        <div class="pharmacy-category-list">
+                            <h4>Categories</h4>
+                            <ul id="pharmacyCatList">
+                                <li class="pharmacy-cat-item active" onclick="selectPharmacyCategory('all')">
+                                    <span>All Products</span>
+                                    <span class="count" id="count-all">0</span>
+                                </li>
+                                <!-- Dynamic categories by app.js -->
+                            </ul>
+                        </div>
+
+                        <!-- Prescription Upload Widget -->
+                        <div class="rx-upload-card">
+                            <i data-lucide="file-text" style="width: 2rem; height: 2rem; color: var(--primary); margin-bottom: 0.5rem;"></i>
+                            <h4>Upload Digital Prescription</h4>
+                            <p>Upload a photo or PDF of your prescription. Our pharmacists will review it and coordinate your home delivery order.</p>
+                            
+                            <div class="file-dropzone" id="rxDropzone" onclick="triggerRxFileSelect()">
+                                <i data-lucide="upload-cloud"></i>
+                                <span id="rxFileName">Select Prescription File</span>
+                                <span style="font-size: 0.75rem; color: var(--text-muted); margin-top: 0.25rem;">(PDF, JPG, PNG up to 10MB)</span>
+                                <input type="file" id="rxFileInput" style="display: none;" accept=".pdf,.jpg,.jpeg,.png" onchange="handleRxFileUploaded(event)">
+                            </div>
+                            
+                            <button class="btn btn-secondary" style="width: 100%;" onclick="submitPrescriptionInquiry()">
+                                <i data-lucide="send"></i>
+                                Submit Prescription Order
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Medicine Grid Catalog -->
+                    <div class="medicine-catalog-block">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+                            <h3 style="font-size: 1.5rem;" id="catalogTitle">Medicine Catalog</h3>
+                            <button class="btn btn-outline" onclick="openRefillModal()">
+                                <i data-lucide="refresh-cw"></i>
+                                Refill Request Form
+                            </button>
+                        </div>
+
+                        <div class="medicine-grid" id="medicineGrid">
+                            <!-- Dynamic Medicine cards populated by app.js -->
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= HEALTH PACKAGES ================= -->
+        <section id="packages" class="section-padding" style="background-color: var(--bg-tertiary);">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Preventative Health Checkups</h2>
+                    <p>Select from our carefully compiled diagnostics packages tailored for your specific health screening requirements.</p>
+                </div>
+                <div class="packages-grid" id="packagesGrid">
+                    <!-- Dynamic Health Checkup Packages populated by app.js -->
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= PATIENT PORTAL ================= -->
+        <section id="portal" class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Patient Health Portal</h2>
+                    <p>Secure login to view your upcoming sessions, past clinical records, digital prescriptions, and downloadable reports.</p>
+                </div>
+
+                <div class="portal-card">
+                    <!-- Portal Header -->
+                    <div class="portal-header-bar">
+                        <div class="portal-title-block">
+                            <h3 id="portalWelcomeTitle">Patient Account Area</h3>
+                            <p id="portalWelcomeSubtitle">Sign in with phone number for demo evaluation</p>
+                        </div>
+                        <div class="portal-user-badge" id="portalUserBadge" style="display: none;">
+                            <div class="portal-user-avatar" id="portalAvatar">JD</div>
+                            <div>
+                                <strong id="portalUserName">Jane Doe</strong>
+                                <span style="display: block; font-size: 0.75rem; color: var(--text-muted);">Patient #CP-8849</span>
+                            </div>
+                            <button onclick="logoutPatient()" style="color: var(--danger); font-size: 0.8rem; margin-left: 1rem;">
+                                <i data-lucide="log-out"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Portal Grid Body -->
+                    <div id="portalPortalAuthBody">
+                        <!-- Sign in Screen -->
+                        <div style="padding: 4rem 2rem; max-width: 400px; margin: 0 auto; text-align: center;">
+                            <i data-lucide="lock" style="width: 3rem; height: 3rem; color: var(--primary); margin-bottom: 1.5rem;"></i>
+                            <h4 style="margin-bottom: 1rem;">Access Secure Portal</h4>
+                            <div class="form-group">
+                                <label for="portalPhoneInput">Patient Phone Number</label>
+                                <input type="text" id="portalPhoneInput" class="form-control" placeholder="Enter patient phone (e.g. 9876543210)" value="9876543210">
+                            </div>
+                            <button class="btn btn-primary" style="width: 100%;" onclick="loginPatient()">
+                                <i data-lucide="log-in"></i>
+                                Quick Access Demo Portal
+                            </button>
+                            <span style="display: block; font-size: 0.8rem; color: var(--text-muted); margin-top: 1rem;">Evaluation account is prepopulated with demo history data.</span>
+                        </div>
+                    </div>
+
+                    <div id="portalPortalMainBody" class="portal-layout" style="display: none;">
+                        <!-- Sidebar tabs -->
+                        <div class="portal-sidebar-nav">
+                            <div class="portal-nav-list">
+                                <button class="portal-nav-btn active" onclick="switchPortalTab('appointments', event)">
+                                    <i data-lucide="calendar"></i>
+                                    <span>Upcoming Visits</span>
+                                </button>
+                                <button class="portal-nav-btn" onclick="switchPortalTab('history', event)">
+                                    <i data-lucide="history"></i>
+                                    <span>Visit History</span>
+                                </button>
+                                <button class="portal-nav-btn" onclick="switchPortalTab('prescriptions', event)">
+                                    <i data-lucide="file-spreadsheet"></i>
+                                    <span>My Prescriptions</span>
+                                </button>
+                                <button class="portal-nav-btn" onclick="switchPortalTab('reports', event)">
+                                    <i data-lucide="folder-heart"></i>
+                                    <span>Medical Reports</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Content Area -->
+                        <div class="portal-content-pane">
+                            <!-- Pane 1: Appointments -->
+                            <div id="portalPaneAppointments" class="portal-pane active">
+                                <h4>Upcoming Appointments</h4>
+                                <div class="clinic-table-wrapper">
+                                    <table class="clinic-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Doctor</th>
+                                                <th>Department</th>
+                                                <th>Date & Time</th>
+                                                <th>Status</th>
+                                                <th>Actions</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="portalUpcomingApptsTableBody">
+                                            <!-- Dynamic items populated by app.js -->
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+
+                            <!-- Pane 2: History -->
+                            <div id="portalPaneHistory" class="portal-pane">
+                                <h4>Appointment Visit History</h4>
+                                <div class="clinic-table-wrapper">
+                                    <table class="clinic-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Doctor</th>
+                                                <th>Department</th>
+                                                <th>Date</th>
+                                                <th>Purpose / Diagnosis</th>
+                                                <th>Actions</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="portalHistoryApptsTableBody">
+                                            <!-- Dynamic items populated by app.js -->
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+
+                            <!-- Pane 3: Prescriptions -->
+                            <div id="portalPanePrescriptions" class="portal-pane">
+                                <h4>Active Prescriptions</h4>
+                                <div class="clinic-table-wrapper">
+                                    <table class="clinic-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Prescription Date</th>
+                                                <th>Doctor</th>
+                                                <th>Medications</th>
+                                                <th>Instructions</th>
+                                                <th>Refill Status</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="portalPrescriptionsTableBody">
+                                            <!-- Dynamic prescriptions populated by app.js -->
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+
+                            <!-- Pane 4: Reports -->
+                            <div id="portalPaneReports" class="portal-pane">
+                                <h4>Medical & Lab Test Reports</h4>
+                                <div class="clinic-table-wrapper">
+                                    <table class="clinic-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Test Date</th>
+                                                <th>Report Name</th>
+                                                <th>Reference Doctor</th>
+                                                <th>Results Summary</th>
+                                                <th>Document</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="portalReportsTableBody">
+                                            <!-- Dynamic reports populated by app.js -->
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= TESTIMONIALS SECTION ================= -->
+        <section class="section-padding" style="background-color: var(--bg-tertiary);">
+            <div class="container">
+                <div class="section-header">
+                    <h2>What Our Patients Say</h2>
+                    <p>We pride ourselves on providing high-quality, reassuring care. Read verified reviews from patients who experienced our clinic services.</p>
+                </div>
+
+                <div class="testimonials-container">
+                    <div class="testimonials-slider" id="testimonialsSlider">
+                        <!-- Slide 1 -->
+                        <div class="testimonial-slide">
+                            <div class="testimonial-rating">
+                                <i data-lucide="star"></i>
+                                <i data-lucide="star"></i>
+                                <i data-lucide="star"></i>
+                                <i data-lucide="star"></i>
+                                <i data-lucide="star"></i>
+                            </div>
+                            <p class="testimonial-text">"The online booking process was incredibly smooth. I scheduled an appointment with the pediatrician at 10 AM, received confirmation on WhatsApp immediately, and didn't have to wait in queues at all. Truly quality service!"</p>
+                            <div class="testimonial-patient">
+                                Sarah Jenkins
+                                <span>Mother of 5-year old, Pediatric Patient</span>
+                            </div>
+                        </div>
+                        <!-- Slide 2 -->
+                        <div class="testimonial-slide">
+                            <div class="testimonial-rating">
+                                <i data-lucide="star"></i>
+                                <i data-lucide="star"></i>
+                                <i data-lucide="star"></i>
+                                <i data-lucide="star"></i>
+                                <i data-lucide="star"></i>
+                            </div>
+                            <p class="testimonial-text">"Dr. Aris Thorne (Cardiology) was extremely patient and detailed. He explained my diagnostic tests line by line. The patient portal let me download my reports right on my phone without going back to the clinic."</p>
+                            <div class="testimonial-patient">
+                                Arthur Pendelton
+                                <span>Senior Cardiac Patient</span>
+                            </div>
+                        </div>
+                        <!-- Slide 3 -->
+                        <div class="testimonial-slide">
+                            <div class="testimonial-rating">
+                                <i data-lucide="star"></i>
+                                <i data-lucide="star"></i>
+                                <i data-lucide="star"></i>
+                                <i data-lucide="star"></i>
+                                <i data-lucide="star"></i>
+                            </div>
+                            <p class="testimonial-text">"I ordered home delivery for my diabetic medicines by uploading my prescription. Within 3 hours, CarePlus Pharmacy verified the prescription and delivered it to my home. Highly recommended!"</p>
+                            <div class="testimonial-patient">
+                                Melissa Gomez
+                                <span>Diabetes Care Client</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Navigation Dots -->
+                    <div class="testimonials-nav" id="testimonialsNav">
+                        <span class="testimonial-dot active" onclick="jumpToTestimonial(0)"></span>
+                        <span class="testimonial-dot" onclick="jumpToTestimonial(1)"></span>
+                        <span class="testimonial-dot" onclick="jumpToTestimonial(2)"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= ABOUT THE CLINIC & GALLERY ================= -->
+        <section class="section-padding">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-content">
+                        <h3>About CarePlus Clinic</h3>
+                        <p>Founded on the principle of accessibility, CarePlus Clinic provides full-spectrum preventative and curative treatment programs. We blend medical excellence with digital comfort to make booking appointments and getting medicines frictionless.</p>
+                        <p>With accreditation from clinical quality boards, our facility houses diagnostic units, consulting rooms, child-care medical labs, and orthopedic therapeutic spaces.</p>
+                        
+                        <div class="clinic-stats-container">
+                            <div class="clinic-stat-card">
+                                <div class="stat-number" id="count-patients">0</div>
+                                <div class="stat-label">Happy Patients</div>
+                            </div>
+                            <div class="clinic-stat-card">
+                                <div class="stat-number" id="count-treatments">0</div>
+                                <div class="stat-label">Successful Treatments</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery Showcase -->
+                    <div>
+                        <h4 style="font-size: 1.5rem; margin-bottom: 1.5rem;">Our Facility Gallery</h4>
+                        <div class="gallery-grid">
+                            <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=600&q=80', 'Consultation Rooms')">
+                                <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=600&q=80" alt="Consultation Rooms">
+                                <div class="gallery-overlay">
+                                    <i data-lucide="zoom-in"></i>
+                                </div>
+                            </div>
+                            <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=600&q=80', 'Modern Laboratory')">
+                                <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=600&q=80" alt="Modern Laboratory">
+                                <div class="gallery-overlay">
+                                    <i data-lucide="zoom-in"></i>
+                                </div>
+                            </div>
+                            <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&w=600&q=80', 'Therapeutic Ward')">
+                                <img src="https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&w=600&q=80" alt="Therapeutic Ward">
+                                <div class="gallery-overlay">
+                                    <i data-lucide="zoom-in"></i>
+                                </div>
+                            </div>
+                            <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&w=600&q=80', 'Pharmacy Center')">
+                                <img src="https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&w=600&q=80" alt="Pharmacy Center">
+                                <div class="gallery-overlay">
+                                    <i data-lucide="zoom-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= CONTACT & MAP ================= -->
+        <section id="contact" class="section-padding" style="background-color: var(--bg-tertiary);">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Reach Our Clinic</h2>
+                    <p>Have questions? Visit us, call our desk, or open a chat on WhatsApp with our representative instantly.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Google Maps Mockup -->
+                    <div class="map-wrapper">
+                        <div class="map-mock-bg">
+                            <i data-lucide="map-pin"></i>
+                            <h4>CarePlus Main Facility</h4>
+                            <p>120 Healthcare Parkway, Medical Plaza, Suite 400</p>
+                            <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 1rem;">(Mock interactive map coordinates active for demonstration)</p>
+                            <button class="btn btn-outline" style="margin-top: 1rem;" onclick="simulateGoogleMapsDirections()">
+                                <i data-lucide="navigation"></i>
+                                Get Directions via Google Maps
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Details Card -->
+                    <div class="contact-details-card">
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon">
+                                <i data-lucide="map-pin"></i>
+                            </div>
+                            <div class="contact-detail-text">
+                                <h4>Physical Address</h4>
+                                <p>120 Healthcare Parkway, Suite 400<br>Austin, Texas, 78701</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon">
+                                <i data-lucide="phone"></i>
+                            </div>
+                            <div class="contact-detail-text">
+                                <h4>Desk Phone Numbers</h4>
+                                <p>Appointments: +1 (512) 555-0145<br>Billing desk: +1 (512) 555-0177</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon">
+                                <i data-lucide="clock"></i>
+                            </div>
+                            <div class="contact-detail-text">
+                                <h4>Clinic Working Hours</h4>
+                                <p>Mon - Fri: 8:00 AM - 8:00 PM<br>Sat - Sun: 9:00 AM - 5:00 PM</p>
+                            </div>
+                        </div>
+
+                        <div style="border-top: 1px solid var(--border-color); padding-top: 1.5rem;">
+                            <a href="https://wa.me/15125550145" target="_blank" class="btn btn-success" style="width: 100%; justify-content: center; background-color: #25d366; border-color: #25d366; color: white;">
+                                <i data-lucide="message-square"></i>
+                                Chat Live via WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= ADMIN DASHBOARD PANEL ================= -->
+        <section id="admin" class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Clinic Administrative Dashboard</h2>
+                    <p>Internal portal for clinic personnel. Manage patient bookings, edit doctor profiles, update medicine stocks, and view analytics.</p>
+                </div>
+
+                <div class="admin-dashboard-container">
+                    
+                    <div class="admin-header-bar">
+                        <div class="admin-title">
+                            <h3>Operations Dashboard</h3>
+                            <p>Manage CarePlus clinical data in real-time. Changes here instantly update client-side scheduling lists.</p>
+                        </div>
+                        <div style="display: flex; gap: 1rem; align-items: center;">
+                            <span class="status-indicator approved" style="font-size: 0.8rem;">
+                                <span style="display: inline-block; width: 6px; height: 6px; border-radius:50%; background:var(--success); margin-right:4px;"></span>
+                                Live Sync Active
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="admin-layout">
+                        <!-- Dashboard Navigation -->
+                        <div class="admin-sidebar">
+                            <div class="admin-nav-list">
+                                <button class="admin-nav-btn active" onclick="switchAdminTab('overview', event)">
+                                    <i data-lucide="pie-chart"></i>
+                                    <span>Overview</span>
+                                </button>
+                                <button class="admin-nav-btn" onclick="switchAdminTab('appointments', event)">
+                                    <i data-lucide="calendar"></i>
+                                    <span>Appointments</span>
+                                </button>
+                                <button class="admin-nav-btn" onclick="switchAdminTab('doctors', event)">
+                                    <i data-lucide="users"></i>
+                                    <span>Manage Doctors</span>
+                                </button>
+                                <button class="admin-nav-btn" onclick="switchAdminTab('pharmacy', event)">
+                                    <i data-lucide="pill"></i>
+                                    <span>Pharmacy Orders</span>
+                                </button>
+                                <button class="admin-nav-btn" onclick="switchAdminTab('patients', event)">
+                                    <i data-lucide="database"></i>
+                                    <span>Patient Database</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Dashboard Pane Body -->
+                        <div class="admin-content-pane">
+                            
+                            <!-- Overview Pane -->
+                            <div id="adminPaneOverview" class="admin-pane active">
+                                <h4>Analytics Summary</h4>
+                                <div class="admin-overview-grid">
+                                    <div class="admin-stat-card">
+                                        <div class="admin-stat-icon teal">
+                                            <i data-lucide="calendar"></i>
+                                        </div>
+                                        <div class="admin-stat-info">
+                                            <span>Total Bookings</span>
+                                            <h5 id="adminStatTotalBookings">0</h5>
+                                        </div>
+                                    </div>
+                                    <div class="admin-stat-card">
+                                        <div class="admin-stat-icon blue">
+                                            <i data-lucide="users"></i>
+                                        </div>
+                                        <div class="admin-stat-info">
+                                            <span>Active Doctors</span>
+                                            <h5 id="adminStatActiveDoctors">0</h5>
+                                        </div>
+                                    </div>
+                                    <div class="admin-stat-card">
+                                        <div class="admin-stat-icon green">
+                                            <i data-lucide="pill"></i>
+                                        </div>
+                                        <div class="admin-stat-info">
+                                            <span>Rx Orders</span>
+                                            <h5 id="adminStatPharmacyOrders">0</h5>
+                                        </div>
+                                    </div>
+                                    <div class="admin-stat-card">
+                                        <div class="admin-stat-icon orange">
+                                            <i data-lucide="clock"></i>
+                                        </div>
+                                        <div class="admin-stat-info">
+                                            <span>Pending Appts</span>
+                                            <h5 id="adminStatPendingBookings">0</h5>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+                                    <div style="background: var(--bg-tertiary); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 1.5rem;">
+                                        <h5 style="margin-bottom: 1rem;">Recent Medicine Refill Requests</h5>
+                                        <div class="clinic-table-wrapper">
+                                            <table class="clinic-table">
+                                                <thead>
+                                                    <tr>
+                                                        <th>Patient</th>
+                                                        <th>Medicine</th>
+                                                        <th>Status</th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody id="adminRecentRefillTableBody">
+                                                    <!-- Dynamic -->
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    </div>
+                                    <div style="background: var(--bg-tertiary); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 1.5rem;">
+                                        <h5 style="margin-bottom: 1rem;">Speciality Demographics</h5>
+                                        <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                                            <div>
+                                                <div style="display: flex; justify-content: space-between; font-size: 0.85rem; margin-bottom: 0.25rem;">
+                                                    <span>Pediatrics</span>
+                                                    <span>35%</span>
+                                                </div>
+                                                <div style="width: 100%; height: 6px; background: var(--border-color); border-radius: 3px; overflow: hidden;">
+                                                    <div style="width: 35%; height: 100%; background: var(--primary);"></div>
+                                                </div>
+                                            </div>
+                                            <div>
+                                                <div style="display: flex; justify-content: space-between; font-size: 0.85rem; margin-bottom: 0.25rem;">
+                                                    <span>General Medicine</span>
+                                                    <span>30%</span>
+                                                </div>
+                                                <div style="width: 100%; height: 6px; background: var(--border-color); border-radius: 3px; overflow: hidden;">
+                                                    <div style="width: 30%; height: 100%; background: var(--secondary);"></div>
+                                                </div>
+                                            </div>
+                                            <div>
+                                                <div style="display: flex; justify-content: space-between; font-size: 0.85rem; margin-bottom: 0.25rem;">
+                                                    <span>Cardiology</span>
+                                                    <span>20%</span>
+                                                </div>
+                                                <div style="width: 100%; height: 6px; background: var(--border-color); border-radius: 3px; overflow: hidden;">
+                                                    <div style="width: 20%; height: 100%; background: var(--success);"></div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Appointments Management Pane -->
+                            <div id="adminPaneAppointments" class="admin-pane">
+                                <div class="admin-pane-header">
+                                    <h4>Manage Appointments</h4>
+                                    <span style="font-size: 0.85rem; color: var(--text-muted);">Process pending patients sessions</span>
+                                </div>
+                                <div class="clinic-table-wrapper">
+                                    <table class="clinic-table">
+                                        <thead>
+                                            <tr>
+                                                <th>ID</th>
+                                                <th>Patient Name</th>
+                                                <th>Doctor Name</th>
+                                                <th>Date & Slot</th>
+                                                <th>Status</th>
+                                                <th>Actions</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="adminAppointmentsTableBody">
+                                            <!-- Dynamic appointments data populate -->
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+
+                            <!-- Doctors Management Pane -->
+                            <div id="adminPaneDoctors" class="admin-pane">
+                                <div class="admin-pane-header">
+                                    <h4>Add & Manage Doctors</h4>
+                                    <button class="btn btn-primary" onclick="openAddDoctorFormModal()">
+                                        <i data-lucide="user-plus"></i>
+                                        Add New Doctor
+                                    </button>
+                                </div>
+                                <div class="clinic-table-wrapper">
+                                    <table class="clinic-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Doctor Name</th>
+                                                <th>Speciality</th>
+                                                <th>Qualifications</th>
+                                                <th>Consulting Fee</th>
+                                                <th>Duty Timing</th>
+                                                <th>Status</th>
+                                                <th>Actions</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="adminDoctorsTableBody">
+                                            <!-- Dynamic doctor list data populate -->
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+
+                            <!-- Pharmacy Orders Pane -->
+                            <div id="adminPanePharmacy" class="admin-pane">
+                                <div class="admin-pane-header">
+                                    <h4>Uploaded Prescription & Pharmacy Inquiries</h4>
+                                </div>
+                                <div class="clinic-table-wrapper">
+                                    <table class="clinic-table">
+                                        <thead>
+                                            <tr>
+                                                <th>ID</th>
+                                                <th>Patient Details</th>
+                                                <th>Prescription Attachment</th>
+                                                <th>Submitted Date</th>
+                                                <th>Status</th>
+                                                <th>Actions</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="adminPharmacyOrdersTableBody">
+                                            <!-- Dynamic pharmacy uploads populate -->
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+
+                            <!-- Patients Database Pane -->
+                            <div id="adminPanePatients" class="admin-pane">
+                                <div class="admin-pane-header">
+                                    <h4>Clinical Patient Database</h4>
+                                    <span style="font-size: 0.85rem; color: var(--text-muted);">Comprehensive record directory</span>
+                                </div>
+                                <div class="clinic-table-wrapper">
+                                    <table class="clinic-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Patient ID</th>
+                                                <th>Name</th>
+                                                <th>Phone Number</th>
+                                                <th>Registered Date</th>
+                                                <th>Active Prescriptions</th>
+                                                <th>Medical History Logs</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="adminPatientsTableBody">
+                                            <!-- Dynamic patients directory populate -->
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                
+                <div class="footer-brand">
+                    <a href="#home" class="logo">
+                        <i data-lucide="heart-pulse"></i>
+                        <span>CarePlus</span>Clinic
+                    </a>
+                    <p>Offering top-tier clinic workflows, doctor consultation bookings, medicine stock availability queries, and preventative packages. Restoring health since 2011.</p>
+                    <p style="font-size: 0.8rem; color: #64748b;">Licensed and accredited by health supervision boards.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Clinical Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#services" onclick="navigateToSection('services')">Pediatrics & Neonatal Care</a></li>
+                        <li><a href="#services" onclick="navigateToSection('services')">Gynecology & Obstetrics</a></li>
+                        <li><a href="#services" onclick="navigateToSection('services')">Orthopedics & Joint Therapy</a></li>
+                        <li><a href="#services" onclick="navigateToSection('services')">Cardiology & Diagnostics</a></li>
+                        <li><a href="#services" onclick="navigateToSection('services')">Physiotherapy & Recovery</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#doctors" onclick="navigateToSection('doctors')">Our Qualified Specialists</a></li>
+                        <li><a href="#pharmacy" onclick="navigateToSection('pharmacy')">Pharmacy Catalogs</a></li>
+                        <li><a href="#packages" onclick="navigateToSection('packages')">Checkup Health Packages</a></li>
+                        <li><a href="#portal" onclick="navigateToSection('portal')">Patient Secure Area</a></li>
+                        <li><a href="#admin" onclick="navigateToSection('admin')">Staff Operations Portal</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col footer-newsletter">
+                    <h4>Newsletter Updates</h4>
+                    <p>Subscribe to our newsletter for clinical health notices, wellness advisories, and clinic operation notices.</p>
+                    <form onsubmit="event.preventDefault(); triggerNewsletterToast();">
+                        <input type="email" placeholder="Your Email Address" required>
+                        <button type="submit" class="btn btn-primary" style="padding: 0.6rem 1.25rem;">Join</button>
+                    </form>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 CarePlus Clinic. All rights reserved. Designed for professional patient workflows.</p>
+                <div style="display: flex; gap: 1.5rem;">
+                    <a href="#home">Privacy Policy</a>
+                    <a href="#home">Terms of Service</a>
+                    <a href="#home">Disclaimers</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- ================= BOOKING FLOW MODAL ================= -->
+    <div class="clinic-modal" id="bookingModal">
+        <div class="clinic-modal-content" style="max-width: 900px;">
+            <div class="booking-widget-container">
+                
+                <!-- Left Details Info -->
+                <div class="booking-info-panel">
+                    <div>
+                        <h3>Book Visit</h3>
+                        <p>Complete three easy steps to schedule a clinical appointment with our expert medical team.</p>
+                    </div>
+
+                    <div class="booking-steps-list">
+                        <div class="step-card active" id="bookStepCard1">
+                            <div class="step-number">1</div>
+                            <div class="step-card-text">
+                                <span>Speciality</span>
+                                <strong>Select Doctor</strong>
+                            </div>
+                        </div>
+                        <div class="step-card" id="bookStepCard2">
+                            <div class="step-number">2</div>
+                            <div class="step-card-text">
+                                <span>Availability</span>
+                                <strong>Date & Time Slot</strong>
+                            </div>
+                        </div>
+                        <div class="step-card" id="bookStepCard3">
+                            <div class="step-number">3</div>
+                            <div class="step-card-text">
+                                <span>Patient Details</span>
+                                <strong>Contact Info</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="font-size: 0.8rem; opacity: 0.8; display: flex; align-items: center; gap: 0.4rem;">
+                        <i data-lucide="lock" style="width: 1rem; height: 1rem;"></i>
+                        <span>Secure Patient Data Handling</span>
+                    </div>
+                </div>
+
+                <!-- Right Form Area -->
+                <div class="booking-form-panel">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+                        <h4 id="bookingFormStepTitle" style="font-size: 1.5rem; color: var(--text-primary);">Select Doctor</h4>
+                        <button class="btn-close-modal" onclick="closeBookingModal()">&times;</button>
+                    </div>
+
+                    <!-- STEP 1: Select Doctor -->
+                    <div class="booking-flow-step active" id="bookStepContent1">
+                        <div class="form-group">
+                            <label for="bookSpecialitySelect">Clinical Speciality / Department</label>
+                            <select id="bookSpecialitySelect" class="form-control" onchange="handleBookDeptChanged()">
+                                <!-- Dynamic options by app.js -->
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="bookDoctorSelect">Preferred Medical Specialist</label>
+                            <select id="bookDoctorSelect" class="form-control" onchange="handleBookDocChanged()">
+                                <!-- Dynamic options by app.js -->
+                            </select>
+                        </div>
+                        <div id="bookingSelectedDocProfileSummary" style="margin-top: 1.5rem; display: none;">
+                            <!-- Doc profile card preview inside booking widget -->
+                        </div>
+                    </div>
+
+                    <!-- STEP 2: Select Date & Time -->
+                    <div class="booking-flow-step" id="bookStepContent2">
+                        <label class="form-group-label" style="display:block; font-weight:600; font-size:0.9rem; margin-bottom:0.5rem; color:var(--text-primary);">Select Date</label>
+                        <!-- Custom Calendar Widget -->
+                        <div class="calendar-container">
+                            <div class="calendar-header">
+                                <button class="calendar-nav-btn" onclick="navigateCalendar(-1)" type="button">
+                                    <i data-lucide="chevron-left" style="width: 1rem; height: 1rem;"></i>
+                                </button>
+                                <span class="calendar-month" id="calendarMonthTitle">June 2026</span>
+                                <button class="calendar-nav-btn" onclick="navigateCalendar(1)" type="button">
+                                    <i data-lucide="chevron-right" style="width: 1rem; height: 1rem;"></i>
+                                </button>
+                            </div>
+                            <div class="calendar-grid" id="calendarDaysGrid">
+                                <!-- Dynamic calendar cells populated by app.js -->
+                            </div>
+                        </div>
+
+                        <label class="form-group-label" style="display:block; font-weight:600; font-size:0.9rem; margin-bottom:0.5rem; color:var(--text-primary);">Select Time Slot</label>
+                        <div class="slots-container" id="bookingSlotsContainer">
+                            <!-- Dynamic slots buttons populated by app.js -->
+                        </div>
+                    </div>
+
+                    <!-- STEP 3: Complete Details -->
+                    <div class="booking-flow-step" id="bookStepContent3">
+                        <div class="form-group">
+                            <label for="bookPatientNameInput">Patient Full Name</label>
+                            <input type="text" id="bookPatientNameInput" class="form-control" placeholder="Enter patient name">
+                        </div>
+                        <div class="form-group">
+                            <label for="bookPatientPhoneInput">Contact Phone Number</label>
+                            <input type="text" id="bookPatientPhoneInput" class="form-control" placeholder="Enter mobile number">
+                        </div>
+                        <div class="form-group">
+                            <label for="bookPatientReasonInput">Reason for Consultation (Symptoms/Inquiry)</label>
+                            <textarea id="bookPatientReasonInput" class="form-control" rows="3" placeholder="Briefly describe health concerns"></textarea>
+                        </div>
+                        <div class="form-group" style="display: flex; gap: 0.5rem; align-items: center;">
+                            <input type="checkbox" id="bookWhatsAppConsent" checked style="width: 1rem; height: 1rem; cursor: pointer;">
+                            <label for="bookWhatsAppConsent" style="margin-bottom: 0; font-size: 0.85rem; color: var(--text-muted);">Send confirmation & reminders via WhatsApp / SMS</label>
+                        </div>
+                    </div>
+
+                    <!-- STEP 4: SUCCESS CONFIRMATION -->
+                    <div class="booking-flow-step" id="bookStepContent4">
+                        <div class="success-booking-card">
+                            <div class="checkmark-circle">
+                                <i data-lucide="check"></i>
+                            </div>
+                            <h3>Appointment Request Placed!</h3>
+                            <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 0.5rem;" id="bookingSuccessMessageText">Your appointment is submitted successfully.</p>
+                            <div style="background: var(--bg-tertiary); padding: 1.5rem; border-radius: var(--radius-md); margin-top: 1.5rem; text-align: left;" id="bookingReceiptBox">
+                                <!-- Receipts fields -->
+                            </div>
+                            <div style="display: flex; justify-content: center; gap: 1rem; margin-top: 2rem;">
+                                <button class="btn btn-outline" onclick="closeBookingModal()">Close Window</button>
+                                <button class="btn btn-primary" onclick="navigateToSection('portal'); closeBookingModal();">
+                                    <i data-lucide="layout"></i>
+                                    View in Portal
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Action buttons (Only visible for Step 1, 2, 3) -->
+                    <div class="booking-flow-actions" id="bookingFlowActionsBar">
+                        <button class="btn btn-outline" id="bookingBtnBack" onclick="prevBookingStep()" style="visibility: hidden;">
+                            <i data-lucide="arrow-left"></i>
+                            Back
+                        </button>
+                        <button class="btn btn-primary" id="bookingBtnNext" onclick="nextBookingStep()">
+                            Next Step
+                            <i data-lucide="arrow-right"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ================= ADD NEW DOCTOR MODAL ================= -->
+    <div class="clinic-modal" id="addDoctorModal">
+        <div class="clinic-modal-content">
+            <div class="clinic-modal-header">
+                <h4>Add Doctor to Registry</h4>
+                <button class="btn-close-modal" onclick="closeAddDoctorFormModal()">&times;</button>
+            </div>
+            <div class="clinic-modal-body">
+                <form id="addDoctorForm" onsubmit="handleNewDoctorSubmit(event)">
+                    <div class="form-group">
+                        <label for="newDocName">Doctor Full Name (with credentials)</label>
+                        <input type="text" id="newDocName" class="form-control" placeholder="e.g. Dr. Arthur Miller, MD" required>
+                    </div>
+                    <div class="admin-form-row">
+                        <div class="form-group">
+                            <label for="newDocDept">Department / Speciality</label>
+                            <select id="newDocDept" class="form-control" required>
+                                <option value="General Medicine">General Medicine</option>
+                                <option value="Pediatrics">Pediatrics</option>
+                                <option value="Gynecology">Gynecology</option>
+                                <option value="Dermatology">Dermatology</option>
+                                <option value="Orthopedics">Orthopedics</option>
+                                <option value="Cardiology">Cardiology</option>
+                                <option value="Physiotherapy">Physiotherapy</option>
+                                <option value="Diagnostics">Diagnostics</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="newDocFee">Consultation Fee ($)</label>
+                            <input type="number" id="newDocFee" class="form-control" placeholder="e.g. 150" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="newDocQual">Qualifications / Hospital Experience</label>
+                        <input type="text" id="newDocQual" class="form-control" placeholder="e.g. Harvard Medical School, 12 Yrs Exp" required>
+                    </div>
+                    <div class="admin-form-row">
+                        <div class="form-group">
+                            <label for="newDocHours">Duty Consulting Hours</label>
+                            <input type="text" id="newDocHours" class="form-control" placeholder="e.g. 09:00 AM - 02:00 PM" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="newDocLanguages">Languages Spoken</label>
+                            <input type="text" id="newDocLanguages" class="form-control" placeholder="e.g. English, Spanish" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="newDocDays">Duty Days (comma-separated)</label>
+                        <input type="text" id="newDocDays" class="form-control" placeholder="e.g. Mon, Tue, Wed, Thu, Fri" required>
+                    </div>
+                    <div style="display: flex; justify-content: flex-end; gap: 1rem; margin-top: 2rem;">
+                        <button type="button" class="btn btn-outline" onclick="closeAddDoctorFormModal()">Cancel</button>
+                        <button type="submit" class="btn btn-primary">Add Doctor</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ================= PHARMACY REFILL REQUEST MODAL ================= -->
+    <div class="clinic-modal" id="refillModal">
+        <div class="clinic-modal-content">
+            <div class="clinic-modal-header">
+                <h4>Medicine Refill Request</h4>
+                <button class="btn-close-modal" onclick="closeRefillModal()">&times;</button>
+            </div>
+            <div class="clinic-modal-body">
+                <form id="refillRequestForm" onsubmit="handleRefillSubmit(event)">
+                    <div class="form-group">
+                        <label for="refillPatientName">Patient Name</label>
+                        <input type="text" id="refillPatientName" class="form-control" placeholder="Enter patient name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="refillPatientPhone">Phone Number</label>
+                        <input type="text" id="refillPatientPhone" class="form-control" placeholder="Enter phone number" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="refillMedicineSelect">Select Medicine from Catalog</label>
+                        <select id="refillMedicineSelect" class="form-control" required>
+                            <!-- Populated dynamically -->
+                        </select>
+                    </div>
+                    <div class="admin-form-row">
+                        <div class="form-group">
+                            <label for="refillQuantity">Quantity (Packs/Units)</label>
+                            <input type="number" id="refillQuantity" class="form-control" min="1" max="10" value="1" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="refillType">Delivery Method</label>
+                            <select id="refillType" class="form-control" required>
+                                <option value="delivery">Home Delivery ($5.00)</option>
+                                <option value="pickup">Clinic Pharmacy Pickup (Free)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group" style="display: flex; gap: 0.5rem; align-items: center;">
+                        <input type="checkbox" id="refillPrescriptionCheck" checked style="width: 1rem; height: 1rem; cursor: pointer;">
+                        <label for="refillPrescriptionCheck" style="margin-bottom: 0; font-size: 0.85rem; color: var(--text-muted);">I have a valid prescription for this medicine (required for Rx medicines)</label>
+                    </div>
+                    <div style="display: flex; justify-content: flex-end; gap: 1rem; margin-top: 2rem;">
+                        <button type="button" class="btn btn-outline" onclick="closeRefillModal()">Cancel</button>
+                        <button type="submit" class="btn btn-primary">Submit Refill Request</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ================= GALLERY LIGHTBOX MODAL ================= -->
+    <div class="lightbox-modal" id="lightboxModal" onclick="closeLightboxModal()">
+        <div class="lightbox-content" onclick="event.stopPropagation()">
+            <button class="lightbox-close" onclick="closeLightboxModal()">&times;</button>
+            <img id="lightboxImg" src="" alt="Lightbox Preview">
+            <p id="lightboxCaption" style="color: #ffffff; text-align: center; margin-top: 1rem; font-weight: 600; font-size: 1.1rem;"></p>
+        </div>
+    </div>
+
+
+    <!-- ================= FLOATING TOAST NOTIFICATION CONTAINER ================= -->
+    <div class="toast-container" id="toastContainer">
+        <!-- Toast elements generated by showToast() in app.js -->
+    </div>
+
+    <!-- Main JS Application Logic -->
+    <script src="app.js"></script>
+</body>
+</html>
